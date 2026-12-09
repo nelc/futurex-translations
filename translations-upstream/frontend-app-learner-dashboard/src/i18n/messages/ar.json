@@ -152,5 +152,15 @@
   "learner-dash.courseCard.banners.credit.rejected": "لم توافق {providerName} على طلبك للحصول على ساعات معتمدة للمساق. لمزيد من المعلومات تواصل مع  {linkToProviderSite} مباشرة.",
   "learner-dash.courseCard.banners.credit.requestCredit": "اطلب ساعات معتمدة",
   "learner-dash.courseCard.banners.credit.viewCredit": "اعرض الساعات المعتمدة",
-  "learner-dash.courseCard.banners.credit.viewDetails": "اعرض التفاصيل"
+  "learner-dash.courseCard.banners.credit.viewDetails": "اعرض التفاصيل",
+  "learner-dash.unenrollConfirm.reasons.prereqs": "ليست لديّ المتطلبات الأكاديمية أو اللغوية اللازمة",
+  "learner-dash.unenrollConfirm.reasons.difficulty": "كانت مادة المقرر صعبة للغاية",
+  "learner-dash.unenrollConfirm.reasons.goals": "لن يساعدني هذا المقرر على تحقيق أهدافي",
+  "learner-dash.unenrollConfirm.reasons.broken": "كان هناك شيء معطّل",
+  "learner-dash.unenrollConfirm.reasons.time": "ليس لديّ الوقت الكافي",
+  "learner-dash.unenrollConfirm.reasons.browse": "أردت فقط تصفّح المحتوى",
+  "learner-dash.unenrollConfirm.reasons.support": "لا أتلقى الدعم الكافي",
+  "learner-dash.unenrollConfirm.reasons.quality": "لست راضيًا عن جودة المحتوى",
+  "learner-dash.unenrollConfirm.reasons.easy": "كانت مادة المقرر سهلة للغاية",
+  "learner-dash.unenrollConfirm.reasons.custom-placeholder": "أخرى"
 }
