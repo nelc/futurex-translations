@@ -475,5 +475,9 @@
   "courseOutline.tray.title": "خطة المساق",
   "courseOutline.completedUnit": "وحدة مكتملة",
   "courseOutline.incompleteUnit": "وحدة غير مكتملة",
-  "discussions.sidebar.open.button": "إظهار دٌرج المناقشات"
+  "discussions.sidebar.open.button": "إظهار دٌرج المناقشات",
+  "progress.detailedGrades.including-ungraded.emptyTable": "ليست لديك حاليًا أي درجات لمسائل منقّطة أو غير منقّطة.",
+  "progress.detailedGrades.practice-label.info.text": "درجات الأنشطة غير المنقّطة المخصصة للتدرّب والتقييم الذاتي.",
+  "progress.detailedGrades.practice.problemScore.label": "درجات التدريب:",
+  "progress.detailedGrades.problem-label.info.text": "درجات الأنشطة التي تُحتسب ضمن درجتك النهائية."
 }
