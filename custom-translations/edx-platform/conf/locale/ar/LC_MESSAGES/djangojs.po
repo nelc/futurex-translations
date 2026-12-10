@@ -780,6 +780,9 @@ msgstr "أمانة العاصمة المقدسة"
 msgid "qassim_region_municipality"
 msgstr "أمانة منطقة القصيم"
 
+msgid "royal_institute_of_traditional_arts"
+msgstr "المعهد الملكي للفنون التقليدية"
+
 msgid "other"
 msgstr "اخرى"
 

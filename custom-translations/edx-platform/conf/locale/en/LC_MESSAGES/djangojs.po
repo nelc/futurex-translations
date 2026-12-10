@@ -780,6 +780,9 @@ msgstr "Holy Makkah Municipality"
 msgid "qassim_region_municipality"
 msgstr "Qassim Region Municipality"
 
+msgid "royal_institute_of_traditional_arts"
+msgstr "Royal Institute of Traditional Arts"
+
 msgid "other"
 msgstr "Other"
 
